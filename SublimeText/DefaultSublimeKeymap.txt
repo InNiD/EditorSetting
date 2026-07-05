@@ -1,0 +1,7 @@
+[
+	{ "keys": ["j", "k"], "command": "exit_insert_mode"},
+    { "keys": ["f1"], "command": "toggle_setting", "args": { "setting": "word_wrap"} },
+    { "keys": ["ctrl+0"], "command": "next_view" },
+    { "keys": ["ctrl+9"], "command": "prev_view" },
+    { "keys": ["ctrl+b"], "command": "toggle_side_bar" },
+]

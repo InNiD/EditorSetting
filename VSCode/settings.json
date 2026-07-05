@@ -1,0 +1,135 @@
+{
+    // Apear
+    "debug.showBreakpointsInOverviewRuler": true,
+    "editor.lineNumbers": "relative",
+    "editor.minimap.enabled": false,
+    "editor.scrollbar.verticalScrollbarSize": 20,
+    "window.dialogStyle": "custom",
+    "window.menuBarVisibility": "compact",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.layoutControl.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.secondarySideBar.showLabels": false,
+    "workbench.startupEditor": "none",
+
+    // Edit
+    "chat.disableAIFeatures": true,
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.mouseWheelZoom": true,
+    "editor.tabSize": 4,
+    // "files.autoSave": "off",
+    "files.trimTrailingWhitespace": true,
+
+    // Font Hack 'SF Mono' 'Dank Mono' 'Fantasque Sans Mono' '等距更纱黑体 SC'
+    // 'Intel One Mono' 'MonacoLigaturized Nerd Font Mono' 'Monaco Nerd Font Mono'
+    // Menlo 'Ubuntu Mono' 'Fira Code' 'Maple Mono Normal NF CN' 'Source Code Pro'
+    // Ligconsolata Inconsolata Monocraft 'JetBrains Mono NL' 'JetBrains Mono'
+    // consolaslxgw <-
+    "editor.fontFamily": "Hack, consolaslxgw",
+    "terminal.integrated.fontFamily": "'Maple Mono Normal NF CN'",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 22,
+
+    // Git
+    "git.path": "D:\\Git\\bin\\git.exe",
+
+    // Smooth
+    "editor.cursorBlinking": "smooth",
+    "terminal.integrated.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.smoothScrolling": true,
+
+    // Terminal
+    // "terminal.explorerKind": "external",
+    "terminal.integrated.initialHint": false,
+    "terminal.external.windowsExec": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+
+    // Plugins settings
+    // Background
+    "background.enabled": false,
+    "background.fullscreen": {
+        "images": ["file:///D:/Picture/IA10.jpg"],
+        "opacity": 0.1,
+        "size": "cover",
+        "position": "center",
+        "interval": 0,
+        "random": false
+    },
+
+    // CMake
+    "cmake.showOptionsMovedNotification": false,
+    "cmake.configureOnEdit": false,
+    "cmake.configureOnOpen": false,
+
+    // CodeSnap
+    "codesnap.showWindowControls": false,
+    "codesnap.containerPadding": "0",
+
+    // CommentTranslate
+    "commentTranslate.source": "Bing",
+    "commentTranslate.targetLanguage": "zh-CN",
+    "commentTranslate.multiLineMerge": true,
+
+    // Drawio
+    "hediet.vscode-drawio.resizeImages": null,
+
+    // Glasslt
+    "glassit.alpha": 240,
+
+    // ImagePreview
+    "gutterpreview.showImagePreviewOnGutter": false,
+
+    // Jupyter
+    "notebook.cellToolbarLocation": {
+        "default": "right",
+        "jupyter-notebook": "right"
+    },
+
+    // LiveServer
+    "liveServer.settings.donotShowInfoMsg": true,
+
+    // Markdown
+    "markdown-preview-enhanced.previewTheme": "atom-dark.css",
+    "markdown-preview-enhanced.codeBlockTheme": "one-dark.css",
+    "markdown-preview-enhanced.revealjsTheme": "black.css",
+    "markdown-preview-enhanced.enablePreviewZenMode": true,
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+
+    // Verilog
+    "verilog.linting.linter": "xvlog",
+    "verilog.linting.path": "D:\\Xilinx\\2025.1\\Vivado\\bin",
+
+    // Vim
+    "vim.leader": " ",
+    "vim.useCtrlKeys": true,
+    "vim.useSystemClipboard": true,
+    "vim.vimrc.enable": true,
+    "vim.vimrc.path": "D:\\Vim\\_vimrc",
+    "vim.normalModeKeyBindings": [
+        {
+            "before": ["<leader>", "f", "f"],
+            "commands": ["workbench.action.quickOpen"],
+            "silent": true
+        },
+        {
+            "before": ["<leader>", "o", "c"],
+            "commands": ["workbench.view.explorer"],
+            "silent": true
+        },
+        {
+            "before": ["<leader>", "f", "g"],
+            "commands": ["workbench.view.search"],
+            "silent": true
+        },
+    ],
+
+    // Theme
+    // "editor.semanticHighlighting.enabled": true,
+    "workbench.colorTheme": "Catppuccin Frappé",
+    "workbench.productIconTheme": "fluent-icons",
+    "workbench.iconTheme": "material-icon-theme",
+}
+

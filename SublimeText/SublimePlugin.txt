@@ -1,0 +1,21 @@
+A File Icon
+ayu
+BracketHighlighter
+ChineseLocalizations
+ConvertToUTF8
+CTags
+Default
+Markdown
+MarkdownEditing
+Material Theme
+Package Control
+SideBarEnhancements
+SublimeLinter
+SublimeLinter-contrib-xsim
+SystemVerilog
+Theme - Cobalt2
+Theme - Flatland
+Transparency
+User
+Verilog Gadget
+ZZZZZZZZ-Localization
