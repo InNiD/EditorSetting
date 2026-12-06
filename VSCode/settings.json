@@ -1,13 +1,14 @@
 {
-    // Apear
+    // Appear
     "debug.showBreakpointsInOverviewRuler": true,
-    "editor.lineNumbers": "relative",
+    "editor.lineNumbers": "off",
     "editor.minimap.enabled": false,
     "editor.scrollbar.verticalScrollbarSize": 20,
     "window.dialogStyle": "custom",
     "window.menuBarVisibility": "compact",
     "workbench.editor.empty.hint": "hidden",
     "workbench.layoutControl.enabled": false,
+    "workbench.modernUIFrostedGlassOpacity": 50,
     "workbench.navigationControl.enabled": false,
     "workbench.secondarySideBar.showLabels": false,
     "workbench.startupEditor": "none",
@@ -100,7 +101,8 @@
 
     // Ssh
     "remote.SSH.remotePlatform": {
-        "172.16.108.42": "linux"
+        "172.16.108.42": "linux",
+        "chenyf": "linux"
     },
 
     // Verilog
@@ -115,17 +117,17 @@
     "vim.vimrc.path": "D:\\Vim\\_vimrc",
     "vim.normalModeKeyBindings": [
         {
-            "before": ["<leader>", "f", "f"],
+            "before": ["<leader>", "f"],
             "commands": ["workbench.action.quickOpen"],
             "silent": true
         },
         {
-            "before": ["<leader>", "o", "c"],
+            "before": ["<leader>", "e"],
             "commands": ["workbench.view.explorer"],
             "silent": true
         },
         {
-            "before": ["<leader>", "f", "g"],
+            "before": ["<leader>", "g"],
             "commands": ["workbench.view.search"],
             "silent": true
         },
@@ -143,7 +145,7 @@
 
     // Theme
     // "editor.semanticHighlighting.enabled": true,
-    "workbench.colorTheme": "Catppuccin Frappé",
+    "workbench.colorTheme": "Naysayer88",
     "workbench.productIconTheme": "fluent-icons",
     "workbench.iconTheme": "material-icon-theme"
 }
