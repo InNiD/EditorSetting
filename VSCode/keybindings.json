@@ -195,17 +195,6 @@
     //     "command": "-extension.vim_ctrl+a",
     //     "when": "editorTextFocus && vim.active && vim.use<C-a> && !inDebugRepl"
     // },
-    // 多选冲突
-    {
-        "key": "ctrl+d",
-        "command": "extension.vim_ctrl+d",
-        "when": "editorTextFocus && vim.active && vim.use<C-d> && !inDebugRepl && vim.mode == 'Normal'"
-    },
-    {
-        "key": "ctrl+d",
-        "command": "-extension.vim_ctrl+d",
-        "when": "editorTextFocus && vim.active && vim.use<C-d> && !inDebugRepl"
-    },
     // 关闭分屏冲突
     {
         "key": "alt+w",
