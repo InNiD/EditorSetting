@@ -147,4 +147,5 @@
     // Theme
     // "editor.semanticHighlighting.enabled": true,
     "workbench.colorTheme": "Nord"
+    "workbench.iconTheme": "material-icon-theme"
 }
