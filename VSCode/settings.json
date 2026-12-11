@@ -4,9 +4,9 @@
     "editor.lineNumbers": "off",
     "editor.minimap.enabled": false,
     "editor.scrollbar.verticalScrollbarSize": 20,
+    "window.density.layout": "compact",
     "window.dialogStyle": "custom",
     "window.menuBarVisibility": "compact",
-    "workbench.activityBar.location": "top",
     "workbench.editor.empty.hint": "hidden",
     "workbench.layoutControl.enabled": false,
     "workbench.modernUIFrostedGlassOpacity": 50,
@@ -146,6 +146,7 @@
 
     // Theme
     // "editor.semanticHighlighting.enabled": true,
-    "workbench.colorTheme": "Nord"
-    "workbench.iconTheme": "material-icon-theme"
+    "workbench.colorTheme": "Nord",
+    "workbench.iconTheme": "material-icon-theme",
 }
+
